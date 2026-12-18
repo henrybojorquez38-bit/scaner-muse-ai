@@ -1,0 +1,9 @@
+{
+  "name": "Scaner muse AI",
+  "description": "An intelligent coding companion for building, optimizing, and managing your applications using advanced Gemini API integration. Remplasa la API por weft para mejor fuides de no tener que ocuparla solo de tenerla al alcance pero la idea es que funcione sin gas de api y que lo Aga de forma natural  pero con weft para que se adapte sin apis y que no tenga que necesitar ninguna de los dos recursos ",
+  "icon": "/icon.webp",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
